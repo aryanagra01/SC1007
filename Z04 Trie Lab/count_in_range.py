@@ -40,3 +40,25 @@ def count_in_range(trie, L, R):
 
     return dfs(node, "")
 
+
+    def count_in_range(trie, L, R):
+        node = trie.root
+
+        def dfs(node, prefix):
+            count = 0
+            if node is None:
+                return count
+            
+            if node.is_end_of_word:
+            if L <= prefix <= R:
+                count += 1
+            
+            child = node.first_child
+            while child:
+                count += dfs(child, prefix + child.char)
+                child = child.next_sibling
+            
+            return count
+        
+        return dfs(node, "")
+

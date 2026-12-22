@@ -20,3 +20,15 @@ def print_all_words_bfs(self):
         while child:
             queue.enqueue((child, prefix+child.char))
             child = child.next
+
+def print_all_words_bfs(self):
+    queue = Queue()
+    queue.enqueue((self.root, ""))
+    words = []
+
+    whiel queue is not empty:
+    node, prefix = queue.dequeue
+    if node.is_end_of_word:
+        words.append(word)
+    
+    

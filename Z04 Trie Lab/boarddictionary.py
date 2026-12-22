@@ -103,6 +103,72 @@
                 ordered_result.append(word)
 
         return ordered_result
-                
+
+
+
+# Q3: Board Dictionary (Trie + DFS + Backtracking)
+#
+# Given a 2D board of letters and a dictionary of words,
+# find all dictionary words that can be formed on the board.
+#
+# Rules:
+# - Start from any cell on the board.
+# - Move only up, down, left or right (no diagonals).
+# - You can change direction while forming a word.
+# - Each cell can only be used once per word.
+# - Use a Trie to store the dictionary.
+# - Return all found words in dictionary order.
+# - Do not include words that cannot be formed.
+#
+# Example:
+# board = [
+#     ["o", "a", "a", "n"],
+#     ["e", "t", "a", "e"],
+#     ["i", "h", "k", "r"],
+#     ["i", "f", "l", "v"]
+# ]
+#
+# dictionary = ["oath", "pea", "eat", "rain"]
+# Output = ["oath", "eat"]
+#
+# Task: Complete board_dictionary(board, dictionary).
+
+    def board_dictionary(self, board, dictionary):
+        trie = Trie()
+        for word in dictionary:
+            trie.insert(word)
+        
+
+        direction = [(-1, 0), (0, -1), (1, 0), (0,1)]
+        results = []
+        node = trie.root
+        row = len(board)
+        col = len(board[0])
+
+        def backtrack(r, c, node, path):
+            if r < 0  or r >= row or c < 0 or c >= col:
+                return 
+            if board[r][c] == '#':
+                return
+            char = board[r][c]
+            child = trie.find_child(char)
+            if child is None:
+                return
+
+            path += char
+            if child.is_end_of_word:
+                results.append(path)
+                child.is_end_of_word = False #so words are not repeaed
+            
+            board[r][c] = '#'
+            for dr, dc in direction:
+                backtrack(r+dr, c+dc, child, path)
+            board[r][c] = char
+
+        for r in range(row):
+            for c in range(col):
+                backtrack(r, c, node, "" )
+
+        return results
 
                 

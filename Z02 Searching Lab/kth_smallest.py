@@ -29,6 +29,33 @@ def kth_smallest_linear(matrix, k):
     low = matrix[0][0]
     high = matrix[n-1][n-1]
 
+    while low < high:
+        mid = (low+high) // 2
+
+        count = 0
+        row = n -1
+        col = 0
+
+        while row >= 0 and col < n:
+            if matrix[row][col] > mid:
+                row -= 1
+            elif matrix[row][col] <= mid:
+                count += row + 1
+                col += 1
+        
+        if count < k:
+            low = mid + 1
+        else:
+            high = mid
+    
+    return low
+
+def kth_smallest_linear(matrix, k):
+    n = len(matrix)
+
+    low = matrix[0][0]
+    high = matrix[n-1][n-1]
+
     #becaseu we are equating the high to be mid, hence it might get stuck in an infinite loop
     while low < high:
         mid = (low + high) // 2

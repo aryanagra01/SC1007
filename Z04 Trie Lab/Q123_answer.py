@@ -101,6 +101,8 @@ class Trie:
         for word in words:
             print(word)
 
+            done
+
 # Assume Trie, TrieNode, and Queue classes have already been defined.
 
 # Create a new Trie instance

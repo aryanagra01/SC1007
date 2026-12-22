@@ -102,6 +102,8 @@ class HashTable:
                 status = "Deleted" if node.deleted else "Occupied"
                 print(f"Slot {i}: {node.key} ({status})")
 
+    
+
 
 # Menu-driven program
 if __name__ == "__main__":

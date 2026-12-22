@@ -122,7 +122,8 @@ class Trie:
 
         # Explore the current child's subtree
         self.dfs_reverse(child, prefix + child.char)
-        
+    
+    too hard omg
 
 
 

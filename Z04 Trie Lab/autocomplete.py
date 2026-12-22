@@ -75,3 +75,21 @@
 
         collect(node, prefix)
         return sorted(results)
+
+    def automcmplete(self, words, prefix):
+        trie = rie()
+        for word in words:
+            trie.insert(word)
+        
+        node = trie.root
+
+        for char in prefix:
+            child = trie._find_child(node, char)
+            if 
+        
+        results []
+
+        def dfs(node, prefix):
+
+        dfs(node, "")
+        return sorted(reuslts)

@@ -17,3 +17,5 @@ for word in ["ccat", "ccap", "bat"]:
     
     node.is_end_fof_word = True
 
+    done
+

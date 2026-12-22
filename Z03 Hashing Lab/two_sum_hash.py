@@ -39,3 +39,18 @@
                 ht.hash_insert(num, i)
         return []
 
+        
+    def two_sum(self, num, target):
+        ht = HashTable(len(nums))
+
+        for index, num in enumerate(nums):
+            want = target - num
+
+            if ht.hash_search(want):
+                index01 = ht.hash_get(want)
+                return (index01, index)
+            
+            if not ht.hash_search(num):
+                ht.hash_insert(num, index) #want to save index as the value to get later 
+        
+

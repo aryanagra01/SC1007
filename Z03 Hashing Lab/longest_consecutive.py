@@ -47,9 +47,32 @@
                 if lenght > longest:
                     longest = lenght
         
-        return longest
+        return longest    
 
         #First loop: Collect all numbers so that we can search for any number instantly, regardless of its position in the original array.
         #Second loop: Identify the start of each sequence and count forwards until it ends.
         #If we didn't insert all numbers first, when we encountered 1, we might not yet know that 2 and 3 exist.
-        #And if we didn't check num - 1, we'd unnecessarily recount sequences starting at 2, 3 and 4.
+        #And if we didn't check num - 1, we'd unnecessarily recount sequences starting
+        
+        # at 2, 3 and 4.
+
+        
+        def longest_consecutive(nums):
+            ht = HashTable(len(nums))
+
+            for num in nums:
+                if not ht.hash_search(num):
+                    ht.hash_insert(num)
+                
+            longest = 0
+
+            for num in nums:
+                if ht.hash_search[num - 1]:
+                    continue
+                
+                current = num
+                while ht.hash_search[current + 1]:
+                    current += 1
+                    longest += 1
+                
+                if 

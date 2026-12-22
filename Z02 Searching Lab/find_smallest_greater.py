@@ -19,6 +19,21 @@
 # arr = [2, 5, 8, 12, 16], x = 6
 # Output: 8
 
+def find_smallest_greater(arr, x):
+    low, high = 0, len(arr) - 1
+    answer = -1 
+    while low <= high:
+
+        mid = (low+high) // 2
+
+        if arr[mid] > x:
+            answer = mid
+            high = mid -1
+        else:
+            low = mid + 1
+    return answer
+        
+
 
 def find_smallest_greater(arr, x):
 

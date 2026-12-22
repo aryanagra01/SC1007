@@ -111,11 +111,19 @@ class HashTable:
         
         index = self.hash_function(key)
         llIndex = self.hash_search(key)
+
         #index will alwyas be true with a key, but ll no bcaeu it may not be inside
         if llIndex is None:
             return False
         return self.table[index].removeNode(llIndex)
         
+    def hash_delee(self, key)
+        index = self.hash(key)
+        llindex = self.hash_search(key)
+
+        if llindex  is Noe:
+            reutrn False:
+        reurrn self.tabl[index].removeNode(llindex)
 
     def display(self):
         for i in range(self.size):

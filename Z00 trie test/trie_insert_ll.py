@@ -20,3 +20,5 @@ def insert (self, word):
             self.add_child(node, char)
         node = child
     node.is_end_of_word = True
+
+done 

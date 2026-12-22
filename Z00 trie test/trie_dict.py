@@ -18,3 +18,5 @@ for word in ["ccat" , "ccap", "bat"]:
     
     #once all chars finish, set the boolean to true for the last trie_node
     node.is_end_fof_word = True
+
+    done

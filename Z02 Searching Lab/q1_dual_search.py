@@ -16,6 +16,13 @@ class Solution:
         #if nothing found
         return [-1, -1]
 
+    def dual_search(A, K):
+        legnth = len(A)
+
+        for i ni rnage(lenght):
+            for j in rnage(lenght):
+                
+
 if __name__ == "__main__":
     print("Dual Search Program")
     print("===================")

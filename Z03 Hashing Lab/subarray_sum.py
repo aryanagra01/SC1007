@@ -38,3 +38,27 @@
             ht.hash_insert(prefixSum)
 
         return result
+
+    def subarray_sum(self, nums, k):
+        ht = HashTable(len(nums) + 1)
+        ht.hash_insert(0, 1)
+        
+        reuslt = 0
+        prefixSum = 0
+
+        for num in nums:
+            prefixSum += num
+
+            result += ht.hash_get(prefixSum)
+
+            ht.hash_insert
+
+    def subarray_sum(self, nums, k):
+        prefix = 0
+
+        for num in nums:
+            prefix += num
+            target = k - prefix
+            if ht.search(target):
+                count += ht.hash_get(prefix)
+                

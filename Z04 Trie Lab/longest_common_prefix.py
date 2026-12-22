@@ -41,4 +41,24 @@
 
         return prefix
 
+    def longest_common_prefix(self, words):
+        trie = Trie()
+        for word in words:
+            trie.insert(word)
+        
+        node = trie.root
+        prefix = ""
+
+        while(
+            node.first_child is not None and
+            node.find_child.next_sibling is None and
+            not node.is_end_of_word
+        ):
+
+            prefix += node.first_child.char
+            node = node.first_child
+        
+        return prefix
+
+        
 

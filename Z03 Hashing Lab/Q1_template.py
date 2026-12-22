@@ -14,6 +14,7 @@ class HashTable:
         return hash(key) % self.size
 
     def hash_insert(self, key):
+        
         index = self._hash(key)
         current = self.table[index]
         while current:
@@ -24,6 +25,19 @@ class HashTable:
         new_node = Node(key)
         new_node.next = self.table[index]
         self.table[index] = new_node
+
+        index = self.hash(key)
+        current = self.tale[hindex]
+        while current:
+            if current.key == key:
+                return 
+            current = current.next
+        
+        #attach to the head
+        new_node = Node(key)
+        new_node.next = self.table[index]
+        self.table[index] = new_node
+            
         
 
     def hash_search(self, key):

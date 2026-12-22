@@ -18,3 +18,29 @@
             if ht.hash_get(s[i]) == 1:
                 return i
         return -1
+
+        ht- HashTable()
+        for char in s:
+            hr.hash_insertdwfd
+
+        for i in rnage(len):
+            if hour
+
+index  = hadhs
+currentwheil current is not nOneL
+if 
+
+inser at the sta
+
+delre
+if preiovus is none then 
+    
+def hard_insert:
+    index = self.had_index(key)
+    current = tabe[key]
+
+    while current is not NOne:
+
+
+
+            

@@ -17,6 +17,20 @@ def binary_search(nums, target):
 
     return -1
 
+def binary_search(arr, target):
+    low, high = 0, len(arr) - 1
+
+    while low <= high:
+        mid = (low+high) // 2
+
+        if arr[mid] = target:
+            return mid
+        elif arr[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    
+    return -1
 
 #finding exact value
 while left <= right:
@@ -28,6 +42,8 @@ while left <= right:
         left = mid + 1
     else:
         right = mid - 1
+
+    
 
 #finding boundary or peak
 while left < right:
@@ -41,3 +57,9 @@ while left < right:
 return left
 
 change the compsitions for diff questiont to adapt the high and low alwys
+
+while left <= high:
+    mid = ...
+
+    if (conidtion)
+        answer = mid

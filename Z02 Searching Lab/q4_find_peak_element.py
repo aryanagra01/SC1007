@@ -25,6 +25,32 @@ class Solution:
         # nums[mid] > nums[mid+1]	mid could be the peak	right = mid
         # The key principle: Only exclude mid when you're certain it cannot be the answer.
 
+    def find_peak(nums):
+        low, high = 0, len(nums) -1
+        
+        while low < high:
+            mid = ....
+            if nums[mid] < nums[mid] + 1:
+                low = mid + 1
+            else:
+                high = mid
+        
+        return high
+
+        or
+
+        low, high = 0, len(s) - 1
+
+        while low <= high:
+            if mid < len(s) and s[mid] < s[mid + 1]:
+                low = mid + 1
+            elif mid > 0 and s[mid] < s[mid - 1]:
+                high = mid - 1
+            else:
+                return mid
+
+
+
 
         while right >= left:
             mid = (left + right) // 2

@@ -92,6 +92,27 @@ def removeBSTNode(node, value):
             #return node, 0
         #when reutrned in the oringal recurive block attach back based on the side the recussion was ran and return the node
 
+    if node is None:
+        return -1
+    
+    if node.data < value:
+        new_right, result = removeBSTNode(node.right, value)
+        node.right = new_right
+        return node, result
+    same thing for the left side wen data > vlaue
+
+    else:
+        if node.left is None:
+            return 
+        elfi ....
+
+        else: #2 children
+        
+
+
+
+    
+
 def printTree(node, level=0, prefix="Root: "):
    if node is not None:
        print(" " * level + prefix + str(node.data))

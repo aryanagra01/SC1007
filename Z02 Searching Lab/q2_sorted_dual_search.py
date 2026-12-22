@@ -18,6 +18,18 @@ class Solution:
         
         return [-1, -1]
 
+        left, right = 0, len(A) - 1
+
+        while left <= right:
+            total = ....
+            if total == K:
+                return (left, right)
+            elif total > K:
+                right -= 1
+            else:
+                
+    
+
 if __name__ == "__main__":
     print("Sorted Dual Search Program")
     print("==========================")

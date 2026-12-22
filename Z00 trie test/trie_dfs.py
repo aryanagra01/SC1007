@@ -18,3 +18,16 @@ def bfs(self, node):
             child = child.next
         
     
+def dfs(self, node):
+    if node 
+
+
+
+def bfs(self, node):
+    queue = Queue()
+    queue.enqueue(node)
+
+    while queue.is_empty not:
+        node  queue.dequeue
+
+def bfd)wrod
